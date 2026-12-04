@@ -1,0 +1,9 @@
+# 实验环境
+distro : Ubuntu 22.04.5 LTS
+kernel : 6.18.58.1-microsoft-standard-WSL2
+gcc    : gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+gdb    : GNU gdb (Ubuntu 12.1-0ubuntu1~22.04.2) 12.1
+python : Python 3.10.12
+pwntools: 4.15.1
+libc   : GNU C Library (Ubuntu GLIBC 2.35-0ubuntu3.18) stable release version 2.35.
+ROPgadget: Version:        ROPgadget v7.7

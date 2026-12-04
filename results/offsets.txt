@@ -1,0 +1,8 @@
+binary         offset  ebp        s           call site
+ret2text          108  0xffffd6c8 0xffffd660  8049207:	e8 44 fe ff ff       	call   8049050 <gets@plt>
+ret2shellcode     108  0xffffd6c8 0xffffd660  80491e2:	e8 69 fe ff ff       	call   8049050 <gets@plt>
+ret2syscall       108  0xffffd648 0xffffd5e0  8049831:	e8 ba 8d 00 00       	call   80525f0 <_IO_gets>
+ret2libc1         108  0xffffd6c8 0xffffd660  8049207:	e8 44 fe ff ff       	call   8049050 <gets@plt>
+ret2libc2         108  0xffffd6c8 0xffffd660  8049207:	e8 44 fe ff ff       	call   8049050 <gets@plt>
+ret2libc3         108  0xffffd6c8 0xffffd660  80491f7:	e8 54 fe ff ff       	call   8049050 <gets@plt>
+ret2reg           108  0xffffd6c8 0xffffd660  80491d2:	e8 79 fe ff ff       	call   8049050 <gets@plt>

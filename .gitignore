@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+bin/
+core
+core.*
+*.log
+*:Zone.Identifier
+tests/test32
+logs/
+build/
