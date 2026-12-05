@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""ret2shellcode：把 shellcode 写进可执行的 buf2，再把返回地址指向 buf2。
-
-课件里 buf2 位于 rwx 段；本机 glibc 默认只让栈可执行，
-因此 build.sh 用 tools/execdata.py 把数据段标记为 RWE（见报告“环境适配”一节）。
-"""
+# ret2shellcode
 from pwn import *
 
 context.log_level = "info"

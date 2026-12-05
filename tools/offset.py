@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""量出每个靶程序的返回地址偏移（课件做法：在 call gets 处看 eax 与 ebp）。
+"""量溢出偏移。
 
-课件第 21～23 页：在 call _gets 处下断点，此时 eax 已经存放了缓冲区 s 的地址，
-用 ebp - eax 得到 s 到栈底的字节数；再 +4 跳过保存的 ebp，
-就是“覆盖到 main() 返回地址”所需的填充长度。
+在 main 里找到 call gets，断在那儿看 eax（缓冲区地址）和 ebp，
+ebp - eax + 4 就是要覆盖到返回地址的填充长度。
 """
 import os
 import re

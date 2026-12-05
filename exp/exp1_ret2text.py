@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""ret2text：把 main() 的返回地址覆盖成 secure() 的地址。
-
-课件做法：checksec 看保护 -> 找 overflow 偏移 -> 找 secure() 地址 -> 覆盖返回地址。
-偏移 108 由 tools/offset.py 在 call gets 处实测（ebp - eax + 4）。
-"""
+# ret2text
 from pwn import *
 
 context.log_level = "info"

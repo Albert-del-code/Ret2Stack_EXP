@@ -1,8 +1,5 @@
 #!/usr/bin/env python3
-"""ret2libc1：调用 system@plt，参数用 .rodata 里现成的 "/bin/sh"。
-
-32 位 cdecl：system 的参数在 [esp+4]，所以返回地址处要再垫 4 字节占位。
-"""
+# ret2libc1
 from pwn import *
 
 context.log_level = "info"

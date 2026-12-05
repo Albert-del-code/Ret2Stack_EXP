@@ -1,8 +1,5 @@
 #!/usr/bin/env python3
-"""ret2libc2：程序里没有 "/bin/sh"，先用 gets 把它写进 buf2，再调 system。
-
-gets 返回后靠 pop ebx;ret 把栈上的 buf2 参数弹掉，堆栈才能对齐到 system。
-"""
+# ret2libc2
 from pwn import *
 
 context.log_level = "info"

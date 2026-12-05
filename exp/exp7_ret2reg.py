@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""ret2reg：程序把 gets 的返回值（缓冲区地址）留在 eax 里，直接跳到 call eax。
-
-进阶题：不依赖程序里的任何 system、也不依赖返回地址指向固定缓冲区，
-而是利用“寄存器里已经存着可控数据地址”这一条件。
-"""
+# ret2reg
 from pwn import *
 
 context.log_level = "info"

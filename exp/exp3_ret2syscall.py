@@ -1,11 +1,5 @@
 #!/usr/bin/env python3
-"""ret2syscall：静态程序里凑出 execve("/bin/sh", NULL, NULL)。
-
-课件链：pop eax;ret / pop ecx ebx;ret / pop edx;ret / int 0x80。
-本机 glibc 2.35 静态链接出的二进制里找不到 pop ecx;ret 与 pop edx;ret，
-只找到一条 popal; ret 9（0x8051da1）——它一次弹出 EDI/ESI/EBP/EBX/EDX/ECX/EAX，
-正好把四个参数寄存器一起设置好，后面接 int 0x80 等价于课件的写法。
-"""
+# ret2syscall
 from pwn import *
 
 context.log_level = "info"

@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""ret2libc3：程序里既没有 system 也没有 "/bin/sh"，两段式利用。
-
-第一段：puts(got["__libc_start_main"]) 泄漏 libc 里的真实地址，返回 _start 重跑；
-第二段：用泄漏值算出 libc 基址，再拼 system("/bin/sh")。
-"""
+# ret2libc3
 import os
 
 from pwn import *
