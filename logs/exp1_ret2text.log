@@ -1,0 +1,22 @@
+[*] '/home/badguy/projects/Ret2Stack_EXP/bin/ret2text'
+    Arch:       i386-32-little
+    RELRO:      Partial RELRO
+    Stack:      No canary found
+    NX:         NX enabled
+    PIE:        No PIE (0x8048000)
+    Stripped:   No
+[+] secure() = 0x80491a6
+[x] Starting local process './bin/ret2text'
+[+] Starting local process './bin/ret2text': pid 659
+[*] payload = 112 bytes
+[x] Receiving all data
+[x] Receiving all data: 0B
+[x] Receiving all data: 10B
+[x] Receiving all data: 110B
+[x] Receiving all data: 122B
+[+] Receiving all data: Done (122B)
+[*] Stopped process './bin/ret2text' (pid 659)
+bye bye ~
+uid=1000(badguy) gid=1000(badguy) groups=1000(badguy),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev)
+RET2TEXT_OK
+

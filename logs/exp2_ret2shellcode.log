@@ -1,0 +1,24 @@
+[*] '/home/badguy/projects/Ret2Stack_EXP/bin/ret2shellcode'
+    Arch:       i386-32-little
+    RELRO:      Partial RELRO
+    Stack:      No canary found
+    NX:         NX enabled on new kernels
+    PIE:        No PIE (0x8048000)
+    Stack:      Executable
+    RWX:        Has RWX segments
+    Stripped:   No
+[+] buf2 = 0x804c060, shellcode = 44 bytes
+[*] payload = 112 bytes
+[x] Starting local process './bin/ret2shellcode'
+[+] Starting local process './bin/ret2shellcode': pid 676
+[x] Receiving all data
+[x] Receiving all data: 0B
+[x] Receiving all data: 10B
+[x] Receiving all data: 110B
+[x] Receiving all data: 127B
+[+] Receiving all data: Done (127B)
+[*] Stopped process './bin/ret2shellcode' (pid 676)
+bye bye ~
+uid=1000(badguy) gid=1000(badguy) groups=1000(badguy),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev)
+RET2SHELLCODE_OK
+

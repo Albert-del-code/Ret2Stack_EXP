@@ -1,0 +1,8 @@
+exp1_ret2text          PASS exit=0
+exp2_ret2shellcode     PASS exit=0
+exp3_ret2syscall       PASS exit=0
+exp4_ret2libc1         PASS exit=0
+exp5_ret2libc2         PASS exit=0
+exp6_ret2libc3         PASS exit=0
+exp7_ret2reg           PASS exit=0
+7/7 PASS
