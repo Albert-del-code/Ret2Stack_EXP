@@ -1,5 +1,5 @@
 #!/bin/sh
-# 汇总七个靶程序的保护配置（checksec）与关键段的权限（readelf -lW）
+# 七个程序一起 checksec，输出成一列方便对着看
 cd "$(dirname "$0")/.." || exit 1
 export PATH=/home/badguy/pwn-env/bin:$PATH
 
@@ -15,5 +15,4 @@ for f in ret2text ret2shellcode ret2syscall ret2libc1 ret2libc2 ret2libc3 ret2re
   printf '%-15s %-14s %-19s %-28s %-20s %s\n' "$f" "$r" "$c" "$n" "$p" "$s"
 done
 echo
-echo '$ readelf -lW bin/ret2shellcode | grep -E "LOAD|GNU_STACK"'
 readelf -lW bin/ret2shellcode | grep -E 'LOAD|GNU_STACK'
